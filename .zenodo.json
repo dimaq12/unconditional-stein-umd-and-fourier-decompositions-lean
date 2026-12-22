@@ -1,0 +1,21 @@
+{
+  "title": "Stein's inequality from randomised martingale estimates, and interval decompositions of Fourier series and integrals",
+  "upload_type": "publication",
+  "publication_type": "preprint",
+  "access_right": "open",
+  "license": "Apache-2.0",
+  "creators": [{"name": "Serikov, Dmitry"}],
+  "keywords": ["Stein inequality", "UMD space", "Kahane-Khintchine inequality", "Burkholder inequality", "Littlewood-Paley decomposition", "transference", "Lean 4", "Mathlib"],
+  "description": "<p>Paper and Lean 4 formalisation. The first part contains proofs, verified in Lean, of the Kahane-Khintchine inequality in arbitrary normed spaces, of Burkholder's inequality with constant p*-1 for differentially subordinate Hilbert space valued martingales, and of Stein's inequality in L^p(X) from the upper randomised martingale inequality for X in L^p or for the dual space in the conjugate exponent, with the same constant and for all filtrations. The second part concerns the interval decompositions of Deng, Lorist and Veraar: equivalence with equal constants on the circle and on the line for 1 &lt; p &lt; infinity, and lower l^{p'}(L^p) decompositions for scalar functions, 1 &lt; p &lt; 2. The second statement is verified in Lean on the circle for arbitrary partitions of the integers into intervals; on the line both are verified for finite families of intervals. Infinite partitions of the line and the endpoint extrapolation theorem for UMD spaces are proved in the paper only. Formal proofs of the three classical results of the first part, in part more general, also exist in the library TauCeti. The exact maximum 2e^4/5 of the variation of reciprocal Poisson windows is determined in Lean.</p>",
+  "related_identifiers": [
+    {"identifier": "10.1007/s00233-024-10441-x", "relation": "references", "resource_type": "publication-article"},
+    {"identifier": "arXiv:2311.01436", "relation": "references", "resource_type": "publication-article"},
+    {"identifier": "arXiv:2611.12645", "relation": "references", "resource_type": "publication-preprint"},
+    {"identifier": "arXiv:2612.17125", "relation": "references", "resource_type": "publication-preprint"},
+    {"identifier": "arXiv:2002.10396", "relation": "references", "resource_type": "publication-article"},
+    {"identifier": "arXiv:1510.00276", "relation": "references", "resource_type": "publication-article"},
+    {"identifier": "arXiv:2601.04803", "relation": "references", "resource_type": "publication-preprint"},
+    {"identifier": "10.5281/zenodo.25544701", "relation": "references", "resource_type": "publication-preprint"},
+    {"identifier": "https://github.com/TauCetiProject/TauCeti", "relation": "references", "resource_type": "software"}
+  ]
+}
